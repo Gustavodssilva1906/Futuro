@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Plano B</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f6fa;--card:#fff;--tx:#14213d;--mut:#6b7280;--br:#e2e6ee;--pri:#14325c;--ok:#15803d;--bad:#b91c1c;--warn:#b45309;--inf:#2563eb}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1522;--card:#17202f;--tx:#e8edf6;--mut:#94a3b8;--br:#26324a;--pri:#7aa2e3;--ok:#4ade80;--bad:#f87171;--warn:#fbbf24;--inf:#60a5fa}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;padding:12px;max-width:960px;margin-inline:auto}
+h1{font-size:19px;margin:2px 0;color:var(--pri)}h2{font-size:15px;margin:0 0 8px}.sub,.mut{color:var(--mut);font-size:12px}
+.card,.k{background:var(--card);border:1px solid var(--br);border-radius:12px;padding:12px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:10px}.grid .k{margin:0;padding:10px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.k small{color:var(--mut);display:block;font-size:11px}.k b{font-size:17px}.k i{font-style:normal;font-size:11px;color:var(--mut)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}.inf{color:var(--inf)}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:8px 0}.tabs button{white-space:nowrap}
+button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--br);background:var(--card);color:var(--tx);cursor:pointer}
+button.on{background:var(--pri);color:var(--bg);border-color:var(--pri);font-weight:600}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.pg label{font-size:11px;color:var(--mut)}
+input:not([type=checkbox]):not([type=file]){width:100%;padding:8px;border-radius:8px;border:1px solid var(--br);background:var(--bg);color:var(--tx);font:inherit}
+.bar{margin:8px 0}.bar span{display:flex;justify-content:space-between;font-size:12px}.bar div{height:9px;border-radius:5px;background:var(--br);overflow:hidden}.bar div b{display:block;height:100%;background:var(--inf)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:6px 5px;border-bottom:1px solid var(--br);text-align:left;white-space:nowrap}td.r,th.r{text-align:right}
+.al{border-left:4px solid;padding:8px 10px;margin:6px 0;border-radius:6px;background:var(--bg);font-size:13px}
+</style></head><body>
+<div id="app"></div><noscript>Ative o JavaScript para usar o painel.</noscript>
+<script id="blob" type="application/json">{"s":"QpPdkEvZ0H5QEhs8bZuq2w==","i":600000,"b":"3rhFpOWopFL310sWV1Vrhe0pXOJ5GFr6ZuYMBYlRIe4SgUEhPDT54sxXlMj9hyvVqx6FNrhO9oLSJY8F++gjCYbC0N9xcbgf5jRj6pn9gTKtZnWHXV6D8QCs1/1L7YqoooAABpBy5B1Cqc6xONZLvj3qOSA9cqgUCqpm1C2FQR3BL5BeDgp53VNPCgCOUVTL/jehS8zhpoHf8rWiFDOJKrhE/9lSo2m1gozBJl556N9Ct3TrAuLMELpc8JKj3NmqqGuI8WHxhMoEudizDFG2upLsVOwc8+I+y+u7Fy1rdrED9+ywBw1eS8xjtOkV1zHg5bY8cnbqjKx3pFMt4fgyw6B5TolRV0QWhWmYRLH+fvq0hZt4u0yERkgabz5R+cGybGK87id+coDNmasNgt8H08tF6HBEhGdPRPoW3D/zW5RvZBX24GJ0H2tSpV/elxjc+FRZsIA+eyie3PoAM0oLf6eguEzIkhg7Si4IGlf4egwDpUowiy9bFwjvQTY/DwFxA+L76EMI9AqqetHwkUTg46pGupDvJuYExs0jefORqQOo3uB0II637DITmxUeUVA0kg=="}</script>
+<script>
+const $=i=>document.getElementById(i),R=v=>isFinite(v)?v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0}):"—",N=v=>v.toLocaleString("pt-BR",{maximumFractionDigits:1});
+const e8=new TextEncoder(),d8=new TextDecoder(),b2a=u=>btoa(String.fromCharCode(...u)),a2b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const BL=JSON.parse($("blob").textContent);
+async function dk(u,p){const m=await crypto.subtle.importKey("raw",e8.encode(u.trim().toLowerCase()+":"+p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:a2b(BL.s),iterations:BL.i,hash:"SHA-256"},m,{name:"AES-GCM",length:256},true,["encrypt","decrypt"])}
+async function dec(k,s){const r=a2b(s);return JSON.parse(d8.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:r.slice(0,12)},k,r.slice(12))))}
+async function enc(k,o){const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},k,e8.encode(JSON.stringify(o)))),r=new Uint8Array(12+c.length);r.set(iv);r.set(c,12);return b2a(r)}
+let K0,S={},L=[],C={},tab="res";
+const P=[["Poupança","dep","Depósito mensal (R$ de hoje)"],["Poupança","meses","Meses até a compra (20 = Jul/28)"],["Poupança","saldo0","Saldo em 30/11/2026"],["Poupança","cdi","CDI médio % a.a."],["Poupança","ir","IR sobre rendimento %"],
+["Metas","meta","Meta total na compra (R$ de hoje)"],["Metas","entrada","Entrada total"],["Metas","fgtsEnt","FGTS na entrada"],["Metas","custos","ITBI/cartório (hipótese)"],["Metas","lance","Lance do consórcio"],["Metas","alvo","Reserva-alvo (6 meses)"],
+["Inflação e reajuste","ipca","IPCA % a.a."],["Inflação e reajuste","reaj","Reajuste dele % a.a."],["Inflação e reajuste","mreaj","Mês do reajuste (8 = Jul/27)"],["Inflação e reajuste","pg","% do ganho real poupado"],
+["Renda","hl","Líquido dele"],["Renda","el","Líquido dela"],["Renda","hb","Bruto dele"],["Renda","eb","Bruto dela"],
+["Financiamento","preco","Valor do imóvel"],["Financiamento","subs","Subsídio"],["Financiamento","taxa","Juros % a.a."],["Financiamento","prazo","Prazo (meses)"],["Financiamento","seg","Seguros/tarifas por mês"],
+["Orçamento","cond","Condomínio"],["Orçamento","cons","Consórcio"],["Orçamento","fac","Faculdade"],["Orçamento","casa","Luz, água, gás"],["Orçamento","net","Internet e celulares"],["Orçamento","ali","Alimentação extra"],["Orçamento","tra","Transporte"],["Orçamento","sau","Saúde, casa, imprevistos"],["Orçamento","laz","Lazer"],
+["Extras","ferH","1/3 férias dele (mês 9)"],["Extras","ferE","1/3 férias dela (mês 7)"]];
+const MS=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"],lbl=k=>{const t=10+k;return MS[t%12]+"/"+String(2026+Math.floor(t/12)).slice(2)};
+const g=k=>(1+S.ipca/100)**(k/12),nr=k=>k<S.mreaj?0:Math.floor((k-S.mreaj)/12)+1,sH=k=>S.hl*(1+S.reaj/100)**nr(k),sE=k=>S.el*g(k),mr=()=>(1+S.cdi/100*(1-S.ir/100))**(1/12)-1;
+const ext=k=>(S.fon&&k==7?S.ferE*sE(7)/S.el:0)+(S.fon&&k==9?S.ferH*sH(9)/S.hl:0)+(S.d13on&&k==13?sH(13)+sE(13):0);
+function sim(k0,s,D){const m=mr(),o=[];o[k0]=s;for(let k=k0+1;k<=S.meses;k++){s=s*(1+m)+D*g(k-1)+Math.max(sH(k)-S.hl*g(k),0)*S.pg/100+ext(k);o[k]=s}return o}
+function pos(e){const [y,mo,d]=e.d.split("-").map(Number),k=(y-2026)*12+mo-11;if(k<=0)return{k:0,s:e.v};const dm=new Date(y,mo,0).getDate();return{k:Math.min(k,S.meses),s:e.v*(1+mr())**((dm-d)/dm)}}
+const re=o=>Array.from({length:S.meses+1},(_,k)=>o[k]==null?null:o[k]/g(k));
+function calc(){const K=S.meses,F=g(K),so=[...L].sort((a,b)=>a.d.localeCompare(b.d));C.last=so[so.length-1];C.ent=so.map(pos);
+const a=C.last?C.ent[C.ent.length-1]:{k:0,s:S.saldo0};C.k0=a.k;C.plan=sim(0,S.saldo0,S.dep);C.proj=sim(a.k,a.s,S.dep);C.T=S.meta*F;
+const f0=sim(a.k,a.s,0)[K],f1=sim(a.k,a.s,1)[K];C.Dn=f1>f0?(C.T-f0)/(f1-f0):0;C.adj=sim(a.k,a.s,Math.max(C.Dn,0));
+C.cash=S.entrada-S.fgtsEnt;C.need=C.cash+S.custos+S.lance;C.fin=Math.max(S.preco-S.entrada-S.subs,0);const i=S.taxa/1200;C.pm=i?C.fin*i/(1-(1+i)**-S.prazo):C.fin/S.prazo;C.parc=C.pm+S.seg;
+C.rH=sH(K)/F;C.renda=C.rH+S.el;C.rb=S.hb*C.rH/S.hl+S.eb;C.gain=C.rH-S.hl;C.fix=C.parc+S.cond+S.cons+S.fac;C.var=S.casa+S.net+S.ali+S.tra+S.sau+S.laz;C.tot=C.fix+C.var;C.sobra=C.renda-C.tot;C.ess=C.tot-S.laz;C.xm=(S.ferH+S.ferE+C.renda)/12;
+C.finr=C.proj[K]/F;C.res=C.finr-C.need;C.mres=C.res/C.ess}
+const kp=(a,b,c,x)=>`<div class="k"><small>${a}</small><b class="${c||""}">${b}</b><br><i>${x||""}</i></div>`;
+const bar=(a,v,t)=>`<div class="bar"><span><em>${a}</em><b>${R(v)} · ${N(t?v/t*100:0)}%</b></span><div><b style="width:${Math.min(t?v/t*100:0,100)}%"></b></div></div>`;
+const sc=p=>p>=100?["No alvo","ok"]:p>=90?["Atenção","warn"]:["Abaixo","bad"],fd=d=>d.split("-").reverse().join("/"),hoje=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+function chart(ser,hl,pts){const w=640,h=230,p=38,K=S.meses,al=[...ser.flatMap(s=>s[0].filter(v=>v!=null)),...hl.map(l=>l[0]),...pts.map(q=>q[1])],mx=Math.max(...al)*1.1||1,x=k=>p+k*(w-p-10)/K,y=v=>h-24-v/mx*(h-40);let s=`<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto">`;
+for(let i=0;i<=4;i++){const v=mx*i/4;s+=`<line x1="${p}" x2="${w-10}" y1="${y(v)}" y2="${y(v)}" stroke="var(--br)"/><text x="2" y="${y(v)+4}" font-size="10" fill="var(--mut)">${Math.round(v/1000)}k</text>`}
+hl.forEach(l=>s+=`<line x1="${p}" x2="${w-10}" y1="${y(l[0])}" y2="${y(l[0])}" stroke="${l[2]}" stroke-dasharray="5 4"/><text x="${w-12}" y="${y(l[0])-4}" text-anchor="end" font-size="10" fill="${l[2]}">${l[1]}</text>`);
+ser.forEach(q=>s+=`<polyline fill="none" stroke="${q[1]}" stroke-width="2.5"${q[2]?' stroke-dasharray="6 4"':""} points="${q[0].map((v,k)=>v==null?"":x(k)+","+y(v)).filter(Boolean).join(" ")}"/>`);
+pts.forEach(q=>s+=`<circle cx="${x(q[0])}" cy="${y(q[1])}" r="4" fill="var(--warn)"/>`);
+for(let k=0;k<=K;k++)if(k%4==3||k==K)s+=`<text x="${x(k)}" y="${h-8}" text-anchor="middle" font-size="10" fill="var(--mut)">${lbl(k)}</text>`;return s+"</svg>"}
+const T={
+res(){const d=C.finr-S.meta,ok=d>=0,nd=Math.max(C.Dn,0)*g(C.k0),la=C.last;
+return`<div class="grid">${kp("Último saldo",la?R(la.v):"Sem registro",la?"inf":"warn",la?fd(la.d):"Plano parte de "+R(S.saldo0))+kp("Projeção em "+lbl(S.meses),R(C.finr),ok?"ok":"warn","R$ de hoje · nominal "+R(C.proj[S.meses]))+kp("Meta final",R(S.meta),"","R$ de hoje")+kp(ok?"Folga":"Déficit",R(Math.abs(d)),ok?"ok":"bad","Mantendo "+R(S.dep)+"/mês")+kp("Depósito necessário/mês",R(nd),nd>S.dep*g(C.k0)*1.02?"warn":"ok","Próximo mês, nominal; sobe com o IPCA")+kp("Meses restantes",S.meses-C.k0,"","até "+lbl(S.meses))+kp("Parcela estimada",R(C.parc),"",N(C.parc/C.rb*100)+"% da renda bruta")+kp("Sobra pós-mudança",R(C.sobra),C.sobra<0?"bad":C.sobra<150?"warn":"ok","R$ de hoje")}</div>
+<div class="card"><h2>Saldo planejado × real (R$ de hoje)</h2>${chart([[re(C.plan),"var(--inf)"],[re(C.proj),"var(--ok)",1]],[[S.meta,"Meta","var(--warn)"]],C.ent.map(q=>[q.k,q.s/g(q.k)]))}<div class="mut">Azul: plano original · Verde tracejado: projeção a partir do último saldo · Pontos: saldos registrados</div></div>`+T.ris(1)},
+sal(){const s=[...L].sort((a,b)=>b.d.localeCompare(a.d));return`<div class="card"><h2>Registrar saldo</h2><div class="pg"><div><label>Data</label><input type="date" id="sd" value="${hoje()}"></div><div><label>Saldo total guardado (R$)</label><input type="number" step="any" id="sv" placeholder="0,00"></div></div><p><button onclick="addL()">Adicionar</button> <button onclick="csv()">Exportar CSV</button></p><p class="mut">Informe o saldo somado de todas as contas e investimentos reservados para o plano. O plano recalcula a partir do último registro: o saldo rende até o fim do mês e os depósitos seguem no mês seguinte.</p></div>
+<div class="card"><h2>Histórico</h2><div class="tw"><table><tr><th>Data</th><th class="r">Saldo</th><th class="r">Variação</th><th></th></tr>${s.map((e,i)=>`<tr><td>${fd(e.d)}</td><td class="r">${R(e.v)}</td><td class="r">${s[i+1]?R(e.v-s[i+1].v):"—"}</td><td><button onclick="delL('${e.id}')">×</button></td></tr>`).join("")||'<tr><td class="mut">Nenhum registro.</td></tr>'}</table></div></div>`},
+mar(){const K=S.meses,M=[[1,"Fim de 2026"],[7,"Meio de 2027"],[13,"Fim de 2027"],[K,"Compra"]];
+const rows=M.map(([k,n])=>{const pl=C.plan[k],en=C.ent.filter(q=>q.k==k).pop(),fu=k>C.k0,ad=fu?C.adj[k]:null,pr=fu?C.proj[k]:null;let v="—",st=["—",""];
+if(en){v=R(en.s)+' <span class="mut">real</span>';st=sc(en.s/pl*100)}else if(pr!=null){v=R(pr)+' <span class="mut">projeção</span>';st=sc(pr/ad*100)}
+return`<tr><td><b>${n}</b><br><span class="mut">${lbl(k)}</span></td><td class="r">${R(pl)}</td><td class="r">${ad!=null?R(ad):"—"}</td><td class="r">${v}</td><td class="${st[1]}">${st[0]}</td></tr>`}).join("");
+return`<div class="card"><h2>Marcos de acompanhamento (valores nominais)</h2><div class="tw"><table><tr><th>Marco</th><th class="r">Plano original</th><th class="r">Meta ajustada</th><th class="r">Real / projeção</th><th>Status</th></tr>${rows}</table></div>
+<p class="mut">Meta ajustada: saldo necessário em cada data, a partir do último registro, para chegar à meta final com depósito constante corrigido pelo IPCA. Status: marco passado compara o saldo real com o plano original; marco futuro compara a projeção com a meta ajustada. Verde: 100% ou mais. Amarelo: 90% a 99%. Vermelho: abaixo de 90%.</p></div>`},
+pos(){const it=[["Parcela + seguros",C.parc],["Condomínio",S.cond],["Consórcio",S.cons],["Faculdade",S.fac],["Luz, água, gás",S.casa],["Internet e celulares",S.net],["Alimentação extra",S.ali],["Transporte",S.tra],["Saúde, casa, imprevistos",S.sau],["Lazer",S.laz]];
+return`<div class="grid">${kp("Renda líquida",R(C.renda),"","R$ de hoje, com reajuste")+kp("Custos",R(C.tot),"","Fixos "+R(C.fix))+kp("Sobra mensal",R(C.sobra),C.sobra<0?"bad":C.sobra<150?"warn":"ok",N(C.sobra/C.renda*100)+"% da renda")+kp("Valor financiado",R(C.fin),"","Parcela "+R(C.pm)+" sem seguros")}</div>
+<div class="card"><h2>Para onde vai a renda</h2>${it.map(x=>bar(x[0],x[1],C.renda)).join("")}</div>
+<div class="card"><p>13º + 1/3 de férias ≈ ${R(S.ferH+S.ferE+C.renda)}/ano (${R(C.xm)}/mês). Poupança média após a mudança: <b>${R(Math.max(C.sobra,0)+C.xm)}/mês</b>. Reserva possível na compra: <b>${R(C.res)}</b> (${N(C.mres)} meses de custos essenciais).</p><p class="mut">Parcela pela Tabela Price em ${S.prazo} meses a ${S.taxa}% a.a., mais seguros estimados; não é simulação da Caixa. No SAC a primeira parcela seria maior.</p></div>`},
+ris(inl){const a=[],ad=(n,t,e,c)=>a.push([n,t,e,c]),nd=Math.max(C.Dn,0)*g(C.k0),cd=S.dep*g(C.k0);
+nd>cd*1.1?ad("Alto","Depósito atual abaixo do necessário","Precisa de "+R(nd)+"/mês contra "+R(cd),"Aumentar o depósito ou rever a meta"):nd>cd?ad("Moderado","Depósito levemente abaixo do necessário","Precisa de "+R(nd)+"/mês contra "+R(cd),"Ajustar o depósito"):ad("Baixo","Meta no caminho","Projeção de "+R(C.finr)+" contra meta de "+R(S.meta),"Manter");
+C.sobra<0?ad("Crítico","Orçamento pós-mudança negativo","Faltam "+R(-C.sobra)+"/mês","Cortar custos ou buscar subsídio"):C.sobra<150?ad("Alto","Orçamento sem folga depois da mudança","Sobra "+R(C.sobra)+"/mês","Formar a reserva antes da mudança"):ad("Baixo","Orçamento com folga","Sobra "+R(C.sobra)+"/mês","Acompanhar");
+C.mres<3?ad("Alto","Reserva menor que 3 meses","Reserva de "+R(C.res)+" ("+N(C.mres)+" meses)","Aumentar o depósito ou adiar o lance"):C.mres<6?ad("Moderado","Reserva abaixo de 6 meses","Reserva de "+R(C.res)+" ("+N(C.mres)+" meses)","Completar com 13º e férias após a mudança"):ad("Baixo","Reserva-alvo atingida","Reserva de "+R(C.res),"Manter em CDB com liquidez");
+C.parc/C.rb>.3?ad("Alto","Parcela acima de 30% da renda bruta",N(C.parc/C.rb*100)+"%","Aumentar entrada ou subsídio"):ad("Baixo","Parcela dentro do limite de 30%",N(C.parc/C.rb*100)+"% da renda bruta","—");
+ad("Moderado","Regra de 3 anos do FGTS","Ele completa em Jul/2028; ela, em torno de Abr/2029","Confirmar com a Caixa o uso do FGTS e a taxa de cotista");ad("Moderado","Selic em queda","Projeção usa CDI médio de "+S.cdi+"%","Revisar a cada 3 meses");
+const col={Crítico:"var(--bad)",Alto:"var(--bad)",Moderado:"var(--warn)",Baixo:"var(--ok)"};return`<div class="card"><h2>${inl?"Alertas principais":"Riscos e recomendações"}</h2>${(inl?a.slice(0,3):a).map(x=>`<div class="al" style="border-color:${col[x[0]]}"><b style="color:${col[x[0]]}">${x[0]}</b> · ${x[1]}<br><span class="mut">Evidência: ${x[2]}. Ação: ${x[3]}.</span></div>`).join("")}</div>`},
+cfg(){let h="",cur="";P.forEach(p=>{if(p[0]!=cur){cur=p[0];h+=`${h?"</div>":""}<h2 style="margin-top:12px">${cur}</h2><div class="pg">`}h+=`<div><label>${p[2]}</label><input type="number" step="any" value="${S[p[1]]}" onchange="setP('${p[1]}',this.value)"></div>`});
+return`<div class="card">${h}</div></div><div class="card"><label><input type="checkbox" ${S.fon?"checked":""} onchange="S.fon=this.checked?1:0;save();render()"> Incluir 1/3 de férias</label><br><label><input type="checkbox" ${S.d13on?"checked":""} onchange="S.d13on=this.checked?1:0;save();render()"> Incluir 13º de 2027</label></div>
+<div class="card"><h2>Dados e acesso</h2><p class="mut">Os saldos e ajustes ficam criptografados só neste navegador. Limpar os dados do navegador apaga tudo, então exporte um backup de tempos em tempos. Para usar em outro aparelho, exporte aqui e importe lá.</p><p><button onclick="expB()">Exportar backup</button> <button onclick="$('imp').click()">Importar backup</button> <button onclick="sair()">Sair</button></p><input type="file" id="imp" accept=".txt" style="display:none" onchange="impB(this.files[0])"></div>`}};
+const TN={res:"Resumo",sal:"Saldos",mar:"Marcos",pos:"Pós-mudança",ris:"Riscos",cfg:"Config"};
+function render(){calc();$("tabs").innerHTML=Object.keys(TN).map(k=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';render()">${TN[k]}</button>`).join("");$("out").innerHTML=T[tab]()}
+async function save(){try{localStorage.setItem("pb_state",await enc(K0,{S,L}))}catch(e){}}
+function setP(k,v){S[k]=parseFloat(v)||0;save();render()}
+function addL(){const d=$("sd").value,v=parseFloat($("sv").value);if(!d||!(v>=0)||isNaN(v)){alert("Informe a data e o saldo.");return}L.push({id:Date.now().toString(36),d,v});save();render()}
+function delL(id){L=L.filter(e=>e.id!=id);save();render()}
+function dl(t,n,ty){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:ty}));a.download=n;a.click()}
+function csv(){dl("data,saldo\n"+[...L].sort((a,b)=>a.d.localeCompare(b.d)).map(e=>e.d+","+e.v).join("\n"),"saldos.csv","text/csv")}
+async function expB(){dl(await enc(K0,{S,L}),"plano-b-backup.txt","text/plain")}
+function impB(f){if(!f)return;const r=new FileReader();r.onload=async()=>{try{const o=await dec(K0,r.result.trim());S={...S,...o.S};L=o.L||[];await save();render();alert("Backup importado.")}catch(e){alert("Arquivo inválido ou criado com outra senha.")}};r.readAsText(f)}
+function sair(){sessionStorage.removeItem("pb_k");location.reload()}
+function shell(){$("app").innerHTML='<h1>Plano B · Casa própria em Jul/2028</h1><div class="sub">Dados criptografados neste aparelho. Valores em R$ de hoje, salvo indicação. Não é recomendação financeira.</div><div class="tabs" id="tabs"></div><div id="out"></div>';render()}
+async function entrar(key){const cfg=await dec(key,BL.b);K0=key;S=cfg;L=[];const sv=localStorage.getItem("pb_state");if(sv){try{const o=await dec(key,sv);S={...cfg,...o.S};L=o.L||[]}catch(e){localStorage.setItem("pb_old",sv);localStorage.removeItem("pb_state")}}shell()}
+function loginUI(m){$("app").innerHTML=`<div class="card" style="max-width:340px;margin:12vh auto"><h1>Acesso restrito</h1><form onsubmit="return go(event)"><p><input id="u" placeholder="Usuário" autocomplete="username"></p><p><input id="p" type="password" placeholder="Senha" autocomplete="current-password"></p><button id="b" style="width:100%">Entrar</button></form><p class="mut" id="m">${m||""}</p></div>`}
+async function go(ev){ev.preventDefault();const lk=+localStorage.getItem("pb_u")||0;if(Date.now()<lk){$("m").textContent="Muitas tentativas. Aguarde "+Math.ceil((lk-Date.now())/1000)+" s.";return false}
+$("b").disabled=true;$("m").textContent="Verificando…";let k;try{k=await dk($("u").value,$("p").value);await entrar(k)}catch(e){const f=(+localStorage.getItem("pb_f")||0)+1;localStorage.setItem("pb_f",f%5);if(f>=5)localStorage.setItem("pb_u",Date.now()+30000);loginUI("Usuário ou senha incorretos.");return false}
+localStorage.setItem("pb_f",0);sessionStorage.setItem("pb_k",b2a(new Uint8Array(await crypto.subtle.exportKey("raw",k))));return false}
+(async()=>{const s=sessionStorage.getItem("pb_k");if(s){try{await entrar(await crypto.subtle.importKey("raw",a2b(s),"AES-GCM",true,["encrypt","decrypt"]));return}catch(e){sessionStorage.removeItem("pb_k")}}loginUI()})();
+</script></body></html>
